@@ -1,8 +1,8 @@
 class Termscribe < Formula
   desc "Copy clean Markdown transcripts of recent shell commands and their output"
   homepage "https://github.com/mhmdxsadk/termscribe"
-  url "https://github.com/mhmdxsadk/termscribe/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "41dc8b3c0056f00743e58ee97d37c0551f66fb7e5a06b7f0d80cda1dfdbcc4cb"
+  url "https://github.com/mhmdxsadk/termscribe/archive/refs/tags/v0.5.5.tar.gz"
+  sha256 "957eab210dd4be18e7aa695cf5faf8cde2d276144479ad88069c9e37194cfed9"
   license "MIT"
 
   depends_on "rust" => :build
